@@ -727,26 +727,6 @@ body {
 .btn-secondary:hover {
     background: #e8e8e6;
 }
-.btn-google {
-    background: white;
-    color: #444;
-    border: 1.5px solid var(--border);
-    border-radius: 10px;
-    padding: 11px 20px;
-    font-size: 14px;
-    font-weight: 500;
-    font-family: inherit;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: 100%;
-    transition: background 0.15s;
-}
-.btn-google:hover {
-    background: #fafafa;
-}
 .full-width {
     width: 100%;
 }

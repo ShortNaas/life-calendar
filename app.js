@@ -379,18 +379,6 @@ async function doAuth() {
     errEl.classList.remove("hidden");
   }
 }
-async function doGoogle() {
-  const sb = getSb();
-  if (!sb) {
-    toast("Supabase not configured");
-    return;
-  }
-  const { error } = await sb.auth.signInWithOAuth({
-    provider: "google",
-    options: { redirectTo: location.origin + location.pathname },
-  });
-  if (error) toast("Google sign-in failed");
-}
 async function doSignOut() {
   const sb = getSb();
   if (!sb) return;
@@ -1360,7 +1348,6 @@ function bindListeners() {
     document.getElementById("authActionBtn").textContent = "Create Account";
   });
   document.getElementById("authActionBtn").addEventListener("click", doAuth);
-  document.getElementById("googleBtn").addEventListener("click", doGoogle);
   document.getElementById("signOutBtn").addEventListener("click", doSignOut);
 
   // Slide panel
